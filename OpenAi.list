@@ -1,6 +1,6 @@
 # 内容：AI 分流规则
 # 覆盖：OpenAI / ChatGPT / Sora、Claude / Anthropic、Gemini / Google AI
-# 更新：2026-05-21
+# 更新：2026-05-22
 # 说明：放在通用 Google、国外网站、漏网规则之前。
 # 注意：IP-ASN 需要 Mihomo / Clash Meta 等客户端支持；老版 Clash 如报错可删除 IP-ASN 行。
 
@@ -46,18 +46,32 @@ DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,ai.google
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,google.ai
+DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,aiplatform.googleapis.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,geller-pa.googleapis.com
+DOMAIN,assistant-pa.googleapis.com
+DOMAIN,assistant-mobilebackend-pa.googleapis.com
+
+# NotebookLM / Google Labs AI
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,learning.google.com
+DOMAIN-SUFFIX,searchlabs.google.com
+DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,aitestkitchen.withgoogle.com
 
 # Google AI 登录 / 静态依赖（精确域名，避免把整个 Google 拖进 AI 线路）
 DOMAIN,accounts.google.com
+DOMAIN,myaccount.google.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,apis.google.com
 DOMAIN,ogs.google.com
@@ -65,6 +79,14 @@ DOMAIN,www.gstatic.com
 DOMAIN,ssl.gstatic.com
 DOMAIN,fonts.gstatic.com
 DOMAIN,fonts.googleapis.com
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,play-lh.googleusercontent.com
+
+# Google AI 移动端 / 上传 / 后端 API（范围较宽；如需极简规则可按日志收窄）
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,ggpht.com
 
 # AI 服务共用监控 / 客服依赖
 DOMAIN-SUFFIX,sentry.io
